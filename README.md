@@ -8,4 +8,4 @@
 
 #### API: FruityVice [URL: https://www.fruityvice.com/#3]
 
-#### Collaborator: John Morris (jemorris2@waketech.edu)
+#### Collaborator: John Morris (jemorris2@waketech.edu) accepted
